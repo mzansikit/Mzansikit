@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🇿🇦 MzansiKit
 
-<!--
-**mzansikit/Mzansikit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free South African developer toolkit.
+Built for SA developers, by a SA developer.
 
-Here are some ideas to get you started:
+No more copy-pasting the same validation code for every project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+
+### 1. SA ID Validator - `sa-id.js`
+Validates a 13-digit South African ID number using the Luhn algorithm.
+
+```js
+isValidSAID("9801011234088") // true or false
